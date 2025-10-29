@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Your Craft - The Ultimate Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ffd700;
+            color: #333;
+            padding: 18px 40px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .book-preview {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            padding: 80px 20px;
+            flex-wrap: wrap;
+        }
+
+        .book-cover {
+            width: 300px;
+            height: 400px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .book-info {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+        }
+
+        .book-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+
+        .book-info p {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: #666;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            color: #667eea;
+            font-weight: 700;
+            margin: 30px 0;
+        }
+
+        .price span {
+            font-size: 1.2rem;
+            text-decoration: line-through;
+            color: #999;
+            margin-right: 15px;
+        }
+
+        .features {
+            background: #f8f9fa;
+            padding: 80px 20px;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #333;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .feature-card p {
+            color: #666;
+        }
+
+        .testimonials {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #333;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 15px;
+            color: #666;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        .guarantee {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .guarantee h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .guarantee p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .book-info h2 {
+                font-size: 2rem;
+            }
+
+            .features h2, .testimonials h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>Master Your Craft in 30 Days</h1>
+            <p>The proven step-by-step system used by thousands to achieve extraordinary results</p>
+            <a href="#purchase" class="cta-button">Get Your Copy Now - $29</a>
+        </div>
+    </section>
+
+    <section class="book-preview">
+        <div class="book-cover">
+            Master Your Craft
+        </div>
+        <div class="book-info">
+            <h2>Transform Your Skills</h2>
+            <p>This comprehensive guide provides you with everything you need to master any skill in record time.</p>
+            <p>Inside, you'll discover:</p>
+            <ul style="margin-left: 20px; margin-top: 15px;">
+                <li style="margin-bottom: 10px;">✓ The 30-day mastery framework</li>
+                <li style="margin-bottom: 10px;">✓ Proven techniques from top performers</li>
+                <li style="margin-bottom: 10px;">✓ Daily action plans and exercises</li>
+                <li style="margin-bottom: 10px;">✓ Bonus templates and worksheets</li>
+            </ul>
+            <div class="price">
+                <span>$59</span> $29
+            </div>
+            <a href="#purchase" class="cta-button">Buy Now</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>What You'll Learn</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Focus & Clarity</h3>
+                <p>Learn to eliminate distractions and maintain laser focus on what matters most</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Rapid Learning</h3>
+                <p>Master the science-backed techniques that accelerate skill acquisition</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Peak Performance</h3>
+                <p>Unlock your full potential with proven strategies from elite performers</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💪</div>
+                <h3>Build Habits</h3>
+                <p>Create sustainable routines that lead to long-term success</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📈</div>
+                <h3>Track Progress</h3>
+                <p>Use our proven systems to measure and optimize your improvement</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎓</div>
+                <h3>Expert Methods</h3>
+                <p>Apply the same techniques used by world-class achievers</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>What Readers Are Saying</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial">
+                <p>"This book completely changed how I approach learning. Within 30 days, I saw dramatic improvements in my abilities. Highly recommended!"</p>
+                <div class="testimonial-author">- Sarah Mitchell</div>
+            </div>
+            <div class="testimonial">
+                <p>"The strategies in this book are pure gold. I've recommended it to all my colleagues. The frameworks are practical and easy to implement."</p>
+                <div class="testimonial-author">- James Chen</div>
+            </div>
+            <div class="testimonial">
+                <p>"Finally, a guide that delivers on its promises. The 30-day system works! I've already applied it to three different skills."</p>
+                <div class="testimonial-author">- Maria Rodriguez</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="guarantee" id="purchase">
+        <div class="container">
+            <h2>🛡️ 60-Day Money-Back Guarantee</h2>
+            <p>Try the complete system risk-free. If you're not completely satisfied, get a full refund. No questions asked.</p>
+            <a href="#" class="cta-button" onclick="alert('Thank you for your interest! Payment integration coming soon.'); return false;">Get Instant Access Now - $29</a>
+            <p style="margin-top: 20px; font-size: 0.9rem;">Instant digital download • All formats included (PDF, EPUB, MOBI)</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Master Your Craft. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">Privacy Policy | Terms of Service | Contact</p>
+        </div>
+    </footer>
+</body>
+</html>
